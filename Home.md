@@ -1,6 +1,6 @@
-= 仮想化
+# 仮想化
 
-== VMware & CentOS 6
+## VMware & CentOS 6
 1. CentOS 6 64bit の最新版をインストール
   1. Minimum Install
 1. ssh で接続
@@ -9,14 +9,16 @@
 1. apache 停止と起動
 1. シャットダウン
 
-== VirtualBox
+## VirtualBox
 1. VMware と同じ事をやってみて、違い（の無さ）を観察
 
-== RHEL 6
+## RHEL 6
 1. RHEL 64bit の CentOS 6 と同じバージョンで同じ事をやってみて、違い（の無さ）を観察
+  1. RedHat から評価版をダウンロードできるはず
 
-== CentOS 7
+## CentOS 7
 1. CentOS 6 と同じ事をやってみて、違いを観察
   1. 特に systemd 関連
 
-== Linux 基本操作
+## Linux 基本操作
+1. ls, cp, mv
