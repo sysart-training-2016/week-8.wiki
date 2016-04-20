@@ -21,4 +21,7 @@
   1. 特に systemd 関連
 
 ## Linux 基本操作
-1. ls, cp, mv
+1. ls, cd, cp, mv, rm, man
+1. more, tail
+1. shell redirect
+1. vi
