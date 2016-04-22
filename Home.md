@@ -6,7 +6,7 @@
 1. ssh で接続
 1. apache インストール
   1. error_log の確認
-1. apache 停止と起動
+1. apache の status, stop, start, restart
 1. shutdown と reboot
 
 ## VirtualBox
