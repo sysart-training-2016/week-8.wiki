@@ -9,6 +9,12 @@
 1. apache の status, stop, start, restart
 1. shutdown と reboot
 
+## Linux 基本操作
+1. ls, cd, cp, mv, rm, man
+1. more, tail
+1. shell redirect
+1. vi
+
 ## VirtualBox
 1. VMware と同じ事をやってみて、違い（の無さ）を観察
 
@@ -19,9 +25,3 @@
 ## CentOS 7
 1. CentOS 6 と同じ事をやってみて、違いを観察
   1. 特に systemd 関連
-
-## Linux 基本操作
-1. ls, cd, cp, mv, rm, man
-1. more, tail
-1. shell redirect
-1. vi
