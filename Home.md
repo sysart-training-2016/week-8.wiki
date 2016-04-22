@@ -2,9 +2,9 @@
 
 ## VMware & CentOS 6
 1. CentOS 6 64bit の最新版をインストール
-  1. Minimum Install
+  1. パッケージ選択は Minimum Install
 1. ssh で接続
-1. apache インストール
+1. apache の install
   1. error_log の確認
 1. apache の status, stop, start, restart
 1. shutdown と reboot
