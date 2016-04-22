@@ -18,7 +18,7 @@
 ## VirtualBox
 1. VMware & CentOS 6 と同じ事をやってみて、違い（の無さ）を観察
 
-## RHEL 6
+## RHEL
 1. Red Hat Enterprise Linux の CentOS 6 と同じバージョンで同じ事をやってみて、違い（の無さ）を観察
   1. RedHat から評価版をダウンロードできる
 
