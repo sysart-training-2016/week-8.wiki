@@ -25,3 +25,7 @@
 ## CentOS 7
 1. CentOS 6 と同じ事をやってみて、違いを観察
   1. 特に systemd 関連
+
+## 余裕があれば
+1. Ubuntu も観察
+1. Hyper-V も観察
