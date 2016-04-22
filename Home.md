@@ -7,7 +7,7 @@
 1. apache インストール
   1. error_log の確認
 1. apache 停止と起動
-1. シャットダウン
+1. shutdown
 
 ## VirtualBox
 1. VMware と同じ事をやってみて、違い（の無さ）を観察
